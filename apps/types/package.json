@@ -1,0 +1,13 @@
+{
+  "name": "@repo/types",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Export schema type IDs as JSON",
+  "scripts": {
+    "build": "tsx src/types.ts"
+  },
+  "devDependencies": {
+    "@repo/core": "workspace:*",
+    "tsx": "^4.21.0"
+  }
+}
